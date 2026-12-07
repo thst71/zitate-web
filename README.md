@@ -110,7 +110,7 @@ The project uses GitHub Actions for continuous integration:
 | `release-notes.adoc` | Release notes |
 | `DOCKER.md` | Docker deployment guide |
 
-The specification is modular: each master includes one file per item from `specification/`. Development with coding agents follows [AGENTS.md](AGENTS.md) and the vendored [agent-skills](https://github.com/thst71/agent-skills) library in `.agents/skills/`.
+The specification is modular: each master includes one file per item from `specification/`. Development with coding agents follows [AGENTS.md](AGENTS.md) and the vendored [agent-skills](https://github.com/the-finest-info/agent-skills) library in `.agents/skills/`.
 
 ## License
 
