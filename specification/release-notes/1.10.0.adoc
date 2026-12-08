@@ -1,6 +1,6 @@
 == Release v1.10.0 (unreleased)
 
-Built with agent-skills v0.5.0.
+Built with agent-skills v0.11.0.
 
 === Fixes
 
@@ -15,6 +15,9 @@ Built with agent-skills v0.5.0.
   "replace" (<<US-7.8>>, <<NFR-2>>, <<NFR-5>>).
 * Dependencies with known vulnerabilities are updated (vite 7.3.7, ws, uuid 14 and others);
   `npm audit` reports none.
+* Dependencies with later advisories are updated as well (cross-spawn, ws, terser,
+  typescript-eslint), and the service worker build uses glob 15 (glob, minimatch); the
+  precached files are unchanged and `npm audit` reports none again.
 * The tests of the entry card dates pass on machines with any locale and time zone.
 * The test of an entry update no longer fails when adding and updating fall into the same
   millisecond.

@@ -55,6 +55,9 @@
   },
   "overrides": {
     "flatted": "3.4.2",
-    "serialize-javascript": "7.1.4"
+    "serialize-javascript": "7.1.4",
+    "workbox-build": {
+      "glob": "^15.0.2"
+    }
   }
 }
