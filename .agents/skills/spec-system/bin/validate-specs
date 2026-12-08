@@ -122,9 +122,13 @@ if [ ! -x "$binary" ]; then
 		if command -v go >/dev/null 2>&1; then
 			echo "validate-specs: download failed, running from source with go" >&2
 			rm -rf "$work"
-			# The Go module path of the published releases; the repository has moved to
-			# the-finest-info, the module path changes only with a release that declares it.
-			exec go run "github.com/thst71/spec-validator/cmd/spec-validator@v$version" "$@"
+			# The module path the pinned release declares: the repository moved to
+			# the-finest-info, and from 0.3.0 the module path follows it.
+			module=github.com/the-finest-info/spec-validator
+			case $version in
+			0.[0-2].*) module=github.com/thst71/spec-validator ;;
+			esac
+			exec go run "$module/cmd/spec-validator@v$version" "$@"
 		fi
 		fail "cannot download $url"
 	fi
