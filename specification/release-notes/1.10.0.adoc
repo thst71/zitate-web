@@ -1,4 +1,4 @@
-== Release v1.10.0 (unreleased)
+== Release v1.10.0 (2026-12-08)
 
 Built with agent-skills v0.11.0.
 
@@ -18,6 +18,8 @@ Built with agent-skills v0.11.0.
 * Dependencies with later advisories are updated as well (cross-spawn, ws, terser,
   typescript-eslint), and the service worker build uses glob 15 (glob, minimatch); the
   precached files are unchanged and `npm audit` reports none again.
+* The image editor passes its changes to the current change handler of the form, not to
+  the one it got when the image was loaded.
 * The tests of the entry card dates pass on machines with any locale and time zone.
 * The test of an entry update no longer fails when adding and updating fall into the same
   millisecond.
@@ -27,3 +29,5 @@ Built with agent-skills v0.11.0.
 * The specification follows the modular layout of agent-skills: one file per requirement,
   technical specification and user story, with anchors and checked traceability; the
   stakeholder input is `SPEC.md`.
+* Coding agents work with `AGENTS.md` and the vendored agent-skills library (v0.11.0), which
+  replace the earlier `.agent-instructions`.
