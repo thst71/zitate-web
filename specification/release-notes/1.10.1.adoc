@@ -1,0 +1,8 @@
+== Release v1.10.1 (unreleased)
+
+Built with agent-skills v0.11.0.
+
+=== Fixes
+
+* Dependencies with later advisories are updated (vite, ws, js-yaml, minimatch, semver), and
+  the tests run on jsdom 31 (parse5); `npm audit` reports none again.
