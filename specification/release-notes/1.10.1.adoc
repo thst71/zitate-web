@@ -6,3 +6,4 @@ Built with agent-skills v0.11.0.
 
 * Dependencies with later advisories are updated (vite, ws, js-yaml, minimatch, semver), and
   the tests run on jsdom 31 (parse5); `npm audit` reports none again.
+* The release workflow and the README use the new owner of the repositories, thst71.
